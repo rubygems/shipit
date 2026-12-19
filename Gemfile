@@ -4,7 +4,7 @@ ruby file: ".ruby-version"
 
 gem "rails", "~> 8.1.4"
 gem "mysql2"
-gem "puma", "~> 8.1"
+gem "puma", "~> 8.2"
 gem "bootsnap", ">= 1.4.2", require: false
 gem "base64", "~> 0.3.0"
 gem "bigdecimal", "~> 4.1"
