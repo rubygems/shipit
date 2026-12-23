@@ -37,7 +37,7 @@ jobs:
             --bindings deployment_id=lint-deploy-id \
             -f lint-manifests > rendered-k8s.yaml
 
-      - uses: jdx/mise-action@v4
+      - uses: jdx/mise-action@v5
         with:
           install_args: kubeconform
       - name: Activate kubeconform
