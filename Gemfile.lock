@@ -93,9 +93,9 @@ GEM
       ice_nine (~> 0.11.0)
       thread_safe (~> 0.3, >= 0.3.1)
     base64 (0.3.0)
-    bigdecimal (4.1.3)
+    bigdecimal (4.1.4)
     bindex (0.8.1)
-    bootsnap (1.26.2)
+    bootsnap (1.27.1)
       msgpack (~> 1.5)
     builder (3.3.0)
     byebug (13.0.0)
@@ -114,15 +114,15 @@ GEM
     concurrent-ruby (1.3.8)
     connection_pool (3.0.3)
     crass (1.0.8)
-    csv (3.3.7)
-    datadog (2.49.0)
+    csv (3.3.8)
+    datadog (2.50.0)
       cgi
-      datadog-ruby_core_source (~> 3.5, >= 3.5.6)
-      libdatadog (~> 48.0.0.1.1)
-      libddwaf (~> 1.30.0.1.0)
+      datadog-ruby_core_source (~> 3.5, >= 3.5.8)
+      libdatadog (~> 52.0.0.0.0)
+      libddwaf (~> 2.0.1.1.0)
       logger
       msgpack
-    datadog-ruby_core_source (3.5.6)
+    datadog-ruby_core_source (3.5.8)
     date (3.6.0)
     descendants_tracker (0.0.4)
       thread_safe (~> 0.3, >= 0.3.1)
@@ -203,7 +203,7 @@ GEM
     i18n (1.15.2)
       concurrent-ruby (~> 1.0)
     ice_nine (0.11.2)
-    io-console (0.9.5)
+    io-console (0.9.6)
     irb (1.19.0)
       pp (>= 0.6.0)
       prism (>= 1.3.0)
@@ -234,19 +234,19 @@ GEM
       recursive-open-struct (~> 1.1, >= 1.1.1)
       rest-client (~> 2.0)
     language_server-protocol (3.17.0.6)
-    libdatadog (48.0.0.1.1)
-    libdatadog (48.0.0.1.1-aarch64-linux)
-    libdatadog (48.0.0.1.1-arm64-darwin)
-    libdatadog (48.0.0.1.1-x86_64-linux)
-    libddwaf (1.30.0.1.0)
+    libdatadog (52.0.0.0.0)
+    libdatadog (52.0.0.0.0-aarch64-linux)
+    libdatadog (52.0.0.0.0-arm64-darwin)
+    libdatadog (52.0.0.0.0-x86_64-linux)
+    libddwaf (2.0.1.1.0)
       ffi (~> 1.0)
-    libddwaf (1.30.0.1.0-aarch64-linux)
+    libddwaf (2.0.1.1.0-aarch64-linux)
       ffi (~> 1.0)
-    libddwaf (1.30.0.1.0-arm64-darwin)
+    libddwaf (2.0.1.1.0-arm64-darwin)
       ffi (~> 1.0)
-    libddwaf (1.30.0.1.0-x86_64-darwin)
+    libddwaf (2.0.1.1.0-x86_64-darwin)
       ffi (~> 1.0)
-    libddwaf (1.30.0.1.0-x86_64-linux)
+    libddwaf (2.0.1.1.0-x86_64-linux)
       ffi (~> 1.0)
     lint_roller (1.1.0)
     listen (3.10.1)
@@ -284,7 +284,7 @@ GEM
     minitest (6.1.0)
       drb (~> 2.0)
       prism (>= 1.5, < 3)
-    msgpack (1.8.7)
+    msgpack (1.8.8)
     multi_json (1.21.2)
     multi_xml (0.9.1)
       bigdecimal (>= 3.1, < 5)
@@ -581,7 +581,7 @@ DEPENDENCIES
   bootsnap (>= 1.4.2)
   byebug
   csv (~> 3.3)
-  datadog (~> 2.49)
+  datadog (~> 2.50)
   dogstatsd-ruby (~> 5.0)
   io-console (~> 0.9)
   json (~> 2.21)
@@ -622,9 +622,9 @@ CHECKSUMS
   autoprefixer-rails (6.4.1.1) sha256=e7ba61ef68e0a3f0f8a37a4970b422a0e3d0a2e4458c26ce44a392bd443b8f5b
   axiom-types (0.1.1) sha256=c1ff113f3de516fa195b2db7e0a9a95fd1b08475a502ff660d04507a09980383
   base64 (0.3.0) sha256=27337aeabad6ffae05c265c450490628ef3ebd4b67be58257393227588f5a97b
-  bigdecimal (4.1.3) sha256=61ebe1e5e559bdc3cc6f2c0ee7f427321fc838f59611c294356eb04d6e21cf66
+  bigdecimal (4.1.4) sha256=786b23cdc1f7d300c68400d618781cf8c812a5eceb657e7792774569a8cae593
   bindex (0.8.1) sha256=7b1ecc9dc539ed8bccfc8cb4d2732046227b09d6f37582ff12e50a5047ceb17e
-  bootsnap (1.26.2) sha256=f0d749dcda6bf5e3d324bc7e126009b2127d2b83db74273d8ded3b4c8e322bb7
+  bootsnap (1.27.1) sha256=edb8a9b07cec3f0ae9471035a2ec9309abddaa2cbe68d65bf6f2a9701bce4676
   builder (3.3.0) sha256=497918d2f9dca528fdca4b88d84e4ef4387256d984b8154e9d5d3fe5a9c8835f
   byebug (13.0.0) sha256=d2263efe751941ca520fa29744b71972d39cbc41839496706f5d9b22e92ae05d
   cgi (0.5.2) sha256=61ca30298171190fd4fa0d8018e57ada456eae9b7a2b78526debf7f0a0e6f8bb
@@ -636,9 +636,9 @@ CHECKSUMS
   concurrent-ruby (1.3.8) sha256=b2f1be836e968ccc78ccfce277ea79c72a88633f22306782c16ff23fb415d1e1
   connection_pool (3.0.3) sha256=e0f8ee3ee0039396753e06e8a2dde0ef028e40f7df29e97f57da7577c489cb5e
   crass (1.0.8) sha256=7a0145c7a2c59f8e7923b3a69ce819c444823a00a5127d805298fea13be24efe
-  csv (3.3.7) sha256=15a3f16f6628da8664d455eb634e7f22031bcf53044923caf56975109e71b9f8
-  datadog (2.49.0) sha256=11778aa6c7077480c13724b7ab8dff47036e11c9f15efcc609e763c5a709f4d5
-  datadog-ruby_core_source (3.5.6) sha256=07d8909b9314af709da80966cf7e160da19ca1c396a8f45d175615f675a89569
+  csv (3.3.8) sha256=1cac2923c8aace44c53f43953ab4ba38f347f4edccccec31c1e6036c09bf8a07
+  datadog (2.50.0) sha256=8508ec79753cdbc8735e8667acef3478f6d6163b80f95f112972e196e1c4a221
+  datadog-ruby_core_source (3.5.8) sha256=66734ef97bda26e5b0fba22b174e595733afa4b93b45049ab7dcf17dac839507
   date (3.6.0) sha256=18ac945c4e24ebd93534f8eab8c2fd8c5604b3e977105b3798d62a1e8d27b580
   descendants_tracker (0.0.4) sha256=e9c41dd4cfbb85829a9301ea7e7c48c2a03b26f09319db230e6479ccdc780897
   dogstatsd-ruby (5.7.1) sha256=d2e211f9635d6bbe773e152e00fd4cb9f165d26e10356dbef8f917f7a9e5d58c
@@ -681,7 +681,7 @@ CHECKSUMS
   http-form_data (2.3.0) sha256=cc4eeb1361d9876821e31d7b1cf0b68f1cf874b201d27903480479d86448a5f3
   i18n (1.15.2) sha256=00f9eb62412fe593b2a65a97daa75300d37abb8f7202ec748e94b6d46a9dd1b5
   ice_nine (0.11.2) sha256=5d506a7d2723d5592dc121b9928e4931742730131f22a1a37649df1c1e2e63db
-  io-console (0.9.5) sha256=83dd9bbf4c4680416629245b39cd4212eb5f4d9a4ea91804870c1f6b846414d5
+  io-console (0.9.6) sha256=1df4aee1622ab6666cd0a5ae5ad9ccc77bddd32d6c3a325fa452011ef1e4b9c1
   irb (1.19.0) sha256=55ee56acbdd6c9fe06a2e6909f46a24e5c41f45f16906bab04e8049cf46f1d27
   jquery-rails (4.6.1) sha256=619f3496cdcdeaae1fd6dafa52dbac3fc45b745d4e09712da4184a16b3a8d9c0
   json (2.21.2) sha256=1f1d3b7cf2b3ba1a69beca0bb6db13d5438b80bff3cd54cdaaa620b9b07c1c6a
@@ -690,15 +690,15 @@ CHECKSUMS
   krane (3.9.2) sha256=64da5d6b80b25e401e1b9a9c4966f2045002948ca56b567df3b2ceb7a237d4d1
   kubeclient (4.13.0) sha256=51f666b14461e1933328670c5b21114d52518b420562728792e1579a9dde0693
   language_server-protocol (3.17.0.6) sha256=5ef2c0c138f8267e1bc631d3328347d354f96724b0af22f2c79516120443b7f0
-  libdatadog (48.0.0.1.1) sha256=7e1ee34cd7768ea6a20437b9e0f61bcf77f3e832bad1195dc52c694b3c1e42b1
-  libdatadog (48.0.0.1.1-aarch64-linux) sha256=af90bef273927e274a341570550318ff4c11ce47d16f2aa53d971da6e6681ba1
-  libdatadog (48.0.0.1.1-arm64-darwin) sha256=7855af75f918eb474ca96e52b4fd4ab2caccabc4e8f846c60b73e49ee482cf9f
-  libdatadog (48.0.0.1.1-x86_64-linux) sha256=06a776ae896e148cf57fd8f4a1ae1db19f0769f85110b542e41a7ba5a9de9aa3
-  libddwaf (1.30.0.1.0) sha256=331632114ef21cc2538d93335ad0b1a6f37de448b5ce9d091a690eec321308d3
-  libddwaf (1.30.0.1.0-aarch64-linux) sha256=c36650249bbbcaf81f0a0715e021d3db37fb1df989390f2744f445d1032d4314
-  libddwaf (1.30.0.1.0-arm64-darwin) sha256=68a67d0daf6bcd8f621fb4a5390c1c2c241433fd3b8aa1516b4ef7518d316c2c
-  libddwaf (1.30.0.1.0-x86_64-darwin) sha256=722b93006eeeaee42a3a5149bd0ab14bca1246524b87a1f40fb7bdbdfc42a624
-  libddwaf (1.30.0.1.0-x86_64-linux) sha256=5cd88c67ed8703cdc9878e089e4eea679d3825cec18de2a9b6093e489fa900eb
+  libdatadog (52.0.0.0.0) sha256=c3ac28b6e18ce5a285eabb9ef63612a60da544500129ee20933f557da770818c
+  libdatadog (52.0.0.0.0-aarch64-linux) sha256=f94481b999bd15bf733646e8a7f0ca7f186a94cc6596e676937282c69497b76b
+  libdatadog (52.0.0.0.0-arm64-darwin) sha256=acd02c7dda5f26eeb9d97f9526401c26686ba218f7d06946ee17c394b71bde54
+  libdatadog (52.0.0.0.0-x86_64-linux) sha256=a00b58379931dd9c52477f3a51fd2540d7ae5171281a82aba70f127a6a325bc4
+  libddwaf (2.0.1.1.0) sha256=8d2c103c94506cf659c1cdec2e65fc41bdb7d5ad3f9eb5fffb31dd00b5092a59
+  libddwaf (2.0.1.1.0-aarch64-linux) sha256=b022ee27adad8e008cd31952fb53a9a1ceebc64ea6353615b540bb0148ce3128
+  libddwaf (2.0.1.1.0-arm64-darwin) sha256=064b34e5dbcc466eeb56973d5e2e3b82afad46ab7f37e5c47bb8fa1a3910de93
+  libddwaf (2.0.1.1.0-x86_64-darwin) sha256=d3c842143086e852a1dbe6282dfe51f16f5a82ac80281b405e77707c97e632f6
+  libddwaf (2.0.1.1.0-x86_64-linux) sha256=f597ef45753764fc3412305d0f654479390c1dacccd9ef0328b104e3f6d45635
   lint_roller (1.1.0) sha256=2c0c845b632a7d172cb849cc90c1bce937a28c5c8ccccb50dfd46a485003cc87
   listen (3.10.1) sha256=4c3f32855657f348747da4dd2372ff3790d90a6b1d3e4f21a3706adb2d04783c
   llhttp-ffi (0.5.1) sha256=9a25a7fc19311f691a78c9c0ac0fbf4675adbd0cca74310228fdf841018fa7bc
@@ -713,7 +713,7 @@ CHECKSUMS
   mini_mime (1.1.5) sha256=8681b7e2e4215f2a159f9400b5816d85e9d8c6c6b491e96a12797e798f8bccef
   mini_portile2 (2.8.9) sha256=0cd7c7f824e010c072e33f68bc02d85a00aeb6fce05bb4819c03dfd3c140c289
   minitest (6.1.0) sha256=ff373595aa8888631e8a5463986a76b3845346ae6d7fa46e139c1633d418076e
-  msgpack (1.8.7) sha256=dfefec761b5f9047e6e8d95d2c7f8af4b3725d984a01942adc533aa819a2df33
+  msgpack (1.8.8) sha256=c7eab4ba08d2b272bf1d8bf1c2f9342b90d8e7a230efd2bf66389052f123320e
   multi_json (1.21.2) sha256=245531eaf54bdba57aba515ff08b4503505c5e09911daa89c5a561e2f85bea8e
   multi_xml (0.9.1) sha256=7ce766b59c17241ed62976caeae1fae9b2431b263398c35396239a68c4a64e57
   multipart-post (2.4.1) sha256=9872d03a8e552020ca096adadbf5e3cb1cd1cdd6acd3c161136b8a5737cdb4a8
